@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:12.289Z",
+  "generated_at": "2026-12-05T12:34:14.757Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -104,6 +104,58 @@
       "last_pushed_at": "2026-02-18T23:36:01.945Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-02-27T03:57:10.514Z",
+      "last_pushed_at": "2026-02-27T03:57:10.514Z",
+      "language": "python",
+      "lines": 31
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-02-27T04:29:22.153Z",
+      "last_pushed_at": "2026-02-27T04:29:22.153Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-02-27T04:31:47.742Z",
+      "last_pushed_at": "2026-02-27T04:31:47.742Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-02-27T05:11:58.991Z",
+      "last_pushed_at": "2026-02-27T05:11:58.991Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
