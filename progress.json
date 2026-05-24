@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:14.757Z",
+  "generated_at": "2026-12-05T12:34:17.257Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -156,6 +156,58 @@
       "last_pushed_at": "2026-02-27T05:11:58.991Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-05-24T07:26:22.803Z",
+      "last_pushed_at": "2026-05-24T07:26:22.803Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2026-05-24T08:42:55.983Z",
+      "last_pushed_at": "2026-05-24T08:42:55.983Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:29": {
+      "kind": "problem",
+      "id": "29",
+      "title": "Random Shuffle of Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/29",
+      "path": "problems/0029-random-shuffle-of-dataset",
+      "first_solved_at": "2026-05-24T09:01:23.687Z",
+      "last_pushed_at": "2026-05-24T09:01:23.687Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:30": {
+      "kind": "problem",
+      "id": "30",
+      "title": "Batch Iterator for Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/30",
+      "path": "problems/0030-batch-iterator-for-dataset",
+      "first_solved_at": "2026-05-24T09:49:19.673Z",
+      "last_pushed_at": "2026-05-24T09:49:19.673Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
