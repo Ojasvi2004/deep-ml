@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:17.257Z",
+  "generated_at": "2026-12-05T12:34:19.678Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -208,6 +208,84 @@
       "last_pushed_at": "2026-05-24T09:49:19.673Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:34": {
+      "kind": "problem",
+      "id": "34",
+      "title": "One-Hot Encoding of Nominal Values",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/34",
+      "path": "problems/0034-one-hot-encoding-of-nominal-values",
+      "first_solved_at": "2026-05-25T09:47:21.256Z",
+      "last_pushed_at": "2026-05-25T09:47:21.256Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-05-25T10:22:32.205Z",
+      "last_pushed_at": "2026-05-25T10:22:32.205Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-05-25T10:24:59.766Z",
+      "last_pushed_at": "2026-05-25T10:24:59.766Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:39": {
+      "kind": "problem",
+      "id": "39",
+      "title": "Implementation of Log Softmax Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/39",
+      "path": "problems/0039-implementation-of-log-softmax-function",
+      "first_solved_at": "2026-05-25T10:43:28.192Z",
+      "last_pushed_at": "2026-05-25T10:43:28.192Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-05-25T10:53:59.779Z",
+      "last_pushed_at": "2026-05-25T10:53:59.779Z",
+      "language": "python",
+      "lines": 4
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-05-25T11:02:49.456Z",
+      "last_pushed_at": "2026-05-25T11:02:49.456Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
