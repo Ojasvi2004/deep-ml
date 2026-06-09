@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:21.962Z",
+  "generated_at": "2026-12-05T12:34:24.154Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -325,6 +325,32 @@
       "last_pushed_at": "2026-05-30T19:28:50.191Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:43": {
+      "kind": "problem",
+      "id": "43",
+      "title": "Implement Ridge Regression Loss Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/43",
+      "path": "problems/0043-implement-ridge-regression-loss-function",
+      "first_solved_at": "2026-06-09T06:59:17.781Z",
+      "last_pushed_at": "2026-06-09T06:59:17.781Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:50": {
+      "kind": "problem",
+      "id": "50",
+      "title": "Implement Lasso Regression using ISTA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/50",
+      "path": "problems/0050-implement-lasso-regression-using-ista",
+      "first_solved_at": "2026-06-09T08:32:48.198Z",
+      "last_pushed_at": "2026-06-09T08:32:48.198Z",
+      "language": "python",
+      "lines": 81
     }
   }
 }
