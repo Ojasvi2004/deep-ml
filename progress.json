@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:24.154Z",
+  "generated_at": "2026-12-05T12:34:26.381Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -351,6 +351,32 @@
       "last_pushed_at": "2026-06-09T08:32:48.198Z",
       "language": "python",
       "lines": 81
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2026-06-10T07:02:38.797Z",
+      "last_pushed_at": "2026-06-10T07:02:38.797Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-06-10T07:10:46.163Z",
+      "last_pushed_at": "2026-06-10T07:10:46.163Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
