@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:26.381Z",
+  "generated_at": "2026-12-05T12:34:28.704Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -377,6 +377,58 @@
       "last_pushed_at": "2026-06-10T07:10:46.163Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:105": {
+      "kind": "problem",
+      "id": "105",
+      "title": "Train Softmax Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/105",
+      "path": "problems/0105-train-softmax-regression-with-gradient-descent",
+      "first_solved_at": "2026-06-11T04:57:17.455Z",
+      "last_pushed_at": "2026-06-11T04:57:17.455Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:106": {
+      "kind": "problem",
+      "id": "106",
+      "title": "Train Logistic Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/106",
+      "path": "problems/0106-train-logistic-regression-with-gradient-descent",
+      "first_solved_at": "2026-06-11T06:39:07.181Z",
+      "last_pushed_at": "2026-06-11T06:39:07.181Z",
+      "language": "python",
+      "lines": 28
+    },
+    "problem:802": {
+      "kind": "problem",
+      "id": "802",
+      "title": "Stochastic Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/802",
+      "path": "problems/0802-stochastic-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2026-06-11T07:34:15.245Z",
+      "last_pushed_at": "2026-06-11T07:34:15.245Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:803": {
+      "kind": "problem",
+      "id": "803",
+      "title": "Mini-Batch Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/803",
+      "path": "problems/0803-mini-batch-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2026-06-11T08:16:31.434Z",
+      "last_pushed_at": "2026-06-11T08:16:31.434Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
