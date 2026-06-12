@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:28.704Z",
+  "generated_at": "2026-12-05T12:34:31.104Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -429,6 +429,19 @@
       "last_pushed_at": "2026-06-11T08:16:31.434Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:805": {
+      "kind": "problem",
+      "id": "805",
+      "title": "Best Variance Reduction Split for Regression Tree",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/805",
+      "path": "problems/0805-best-variance-reduction-split-for-regression-tree",
+      "first_solved_at": "2026-06-12T09:21:21.499Z",
+      "last_pushed_at": "2026-06-12T09:21:21.499Z",
+      "language": "python",
+      "lines": 72
     }
   }
 }
