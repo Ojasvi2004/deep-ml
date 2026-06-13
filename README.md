@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 34 problems · 0 labs · 0 math · 0 intuition
+**37** solved · 37 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,7 +40,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transformation Matrix from Basis B to C](https://www.deep-ml.com/problems/27) | easy | 2026-05-24 | [solution](problems/0027-transformation-matrix-from-basis-b-to-c) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-02-08 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Best Variance Reduction Split for Regression Tree](https://www.deep-ml.com/problems/805) | medium | 2026-06-12 | [solution](problems/0805-best-variance-reduction-split-for-regression-tree) |
+| [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-06-13 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |
 | [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-05-30 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
+| [Implement Decision Tree for Regression](https://www.deep-ml.com/problems/286) | medium | 2026-06-13 | [solution](problems/0286-implement-decision-tree-for-regression) |
+| [Implement Entropy-based Split Selection](https://www.deep-ml.com/problems/284) | medium | 2026-06-13 | [solution](problems/0284-implement-entropy-based-split-selection) |
 | [Implement Lasso Regression using ISTA](https://www.deep-ml.com/problems/50) | medium | 2026-06-09 | [solution](problems/0050-implement-lasso-regression-using-ista) |
 | [Mini-Batch Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/803) | medium | 2026-06-11 | [solution](problems/0803-mini-batch-gradient-descent-step-for-linear-regression) |
 | [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-06-11 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |

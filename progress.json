@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:31.104Z",
+  "generated_at": "2026-12-05T12:34:33.636Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -442,6 +442,45 @@
       "last_pushed_at": "2026-06-12T09:21:21.499Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:284": {
+      "kind": "problem",
+      "id": "284",
+      "title": "Implement Entropy-based Split Selection",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/284",
+      "path": "problems/0284-implement-entropy-based-split-selection",
+      "first_solved_at": "2026-06-13T04:28:22.633Z",
+      "last_pushed_at": "2026-06-13T04:28:22.633Z",
+      "language": "python",
+      "lines": 78
+    },
+    "problem:138": {
+      "kind": "problem",
+      "id": "138",
+      "title": "Find the Best Gini-Based Split for a Binary Decision Tree",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/138",
+      "path": "problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree",
+      "first_solved_at": "2026-06-13T05:17:52.932Z",
+      "last_pushed_at": "2026-06-13T05:17:52.932Z",
+      "language": "python",
+      "lines": 75
+    },
+    "problem:286": {
+      "kind": "problem",
+      "id": "286",
+      "title": "Implement Decision Tree for Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/286",
+      "path": "problems/0286-implement-decision-tree-for-regression",
+      "first_solved_at": "2026-06-13T06:43:49.156Z",
+      "last_pushed_at": "2026-06-13T06:43:49.156Z",
+      "language": "python",
+      "lines": 167
     }
   }
 }
