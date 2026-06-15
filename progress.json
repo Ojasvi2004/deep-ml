@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:33.636Z",
+  "generated_at": "2026-12-05T12:34:35.843Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -481,6 +481,32 @@
       "last_pushed_at": "2026-06-13T06:43:49.156Z",
       "language": "python",
       "lines": 167
+    },
+    "problem:20": {
+      "kind": "problem",
+      "id": "20",
+      "title": "Decision Tree Learning",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/20",
+      "path": "problems/0020-decision-tree-learning",
+      "first_solved_at": "2026-06-15T08:42:46.542Z",
+      "last_pushed_at": "2026-06-15T08:42:46.542Z",
+      "language": "python",
+      "lines": 149
+    },
+    "problem:17": {
+      "kind": "problem",
+      "id": "17",
+      "title": "K-Means Clustering",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/17",
+      "path": "problems/0017-k-means-clustering",
+      "first_solved_at": "2026-06-15T10:40:52.867Z",
+      "last_pushed_at": "2026-06-15T10:40:52.867Z",
+      "language": "python",
+      "lines": 56
     }
   }
 }
