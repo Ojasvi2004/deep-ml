@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:38.062Z",
+  "generated_at": "2026-12-05T12:34:40.501Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -559,6 +559,58 @@
       "last_pushed_at": "2026-06-21T14:13:33.219Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:52": {
+      "kind": "problem",
+      "id": "52",
+      "title": "Implement Recall Metric in Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/52",
+      "path": "problems/0052-implement-recall-metric-in-binary-classification",
+      "first_solved_at": "2026-06-22T04:51:09.718Z",
+      "last_pushed_at": "2026-06-22T04:51:09.718Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:61": {
+      "kind": "problem",
+      "id": "61",
+      "title": "Implement F-Score Calculation for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/61",
+      "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
+      "first_solved_at": "2026-06-22T05:03:12.105Z",
+      "last_pushed_at": "2026-06-22T05:03:12.105Z",
+      "language": "python",
+      "lines": 48
+    },
+    "problem:91": {
+      "kind": "problem",
+      "id": "91",
+      "title": "Calculate F1 Score from Predicted and True Labels",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/91",
+      "path": "problems/0091-calculate-f1-score-from-predicted-and-true-labels",
+      "first_solved_at": "2026-06-22T05:09:59.220Z",
+      "last_pushed_at": "2026-06-22T05:09:59.220Z",
+      "language": "python",
+      "lines": 57
+    },
+    "problem:343": {
+      "kind": "problem",
+      "id": "343",
+      "title": "Implement Random Forest Feature Importance",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/343",
+      "path": "problems/0343-implement-random-forest-feature-importance",
+      "first_solved_at": "2026-06-22T05:40:49.742Z",
+      "last_pushed_at": "2026-06-22T05:40:49.742Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
