@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:40.501Z",
+  "generated_at": "2026-12-05T12:34:42.803Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -611,6 +611,19 @@
       "last_pushed_at": "2026-06-22T05:40:49.742Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:344": {
+      "kind": "problem",
+      "id": "344",
+      "title": "Implement Gradient Boosting Regressor Step",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/344",
+      "path": "problems/0344-implement-gradient-boosting-regressor-step",
+      "first_solved_at": "2026-06-26T09:47:28.772Z",
+      "last_pushed_at": "2026-06-26T09:47:28.772Z",
+      "language": "python",
+      "lines": 91
     }
   }
 }
