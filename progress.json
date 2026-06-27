@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:42.803Z",
+  "generated_at": "2026-12-05T12:34:45.240Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -624,6 +624,58 @@
       "last_pushed_at": "2026-06-26T09:47:28.772Z",
       "language": "python",
       "lines": 91
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-06-27T06:29:54.815Z",
+      "last_pushed_at": "2026-06-27T06:29:54.815Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:96": {
+      "kind": "problem",
+      "id": "96",
+      "title": "Implement the Hard Sigmoid Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/96",
+      "path": "problems/0096-implement-the-hard-sigmoid-activation-function",
+      "first_solved_at": "2026-06-27T06:36:41.962Z",
+      "last_pushed_at": "2026-06-27T06:36:41.962Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:97": {
+      "kind": "problem",
+      "id": "97",
+      "title": "Implement the ELU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/97",
+      "path": "problems/0097-implement-the-elu-activation-function",
+      "first_solved_at": "2026-06-27T06:51:40.166Z",
+      "last_pushed_at": "2026-06-27T06:51:40.166Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:64": {
+      "kind": "problem",
+      "id": "64",
+      "title": "Implement Gini Impurity Calculation for a Set of Classes",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/64",
+      "path": "problems/0064-implement-gini-impurity-calculation-for-a-set-of-classes",
+      "first_solved_at": "2026-06-27T08:13:03.096Z",
+      "last_pushed_at": "2026-06-27T08:13:03.096Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
