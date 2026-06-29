@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:45.240Z",
+  "generated_at": "2026-12-05T12:34:47.688Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -676,6 +676,58 @@
       "last_pushed_at": "2026-06-27T08:13:03.096Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:328": {
+      "kind": "problem",
+      "id": "328",
+      "title": "Vector Norms (L1/L2/L-inf) and the Frobenius Norm",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/328",
+      "path": "problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm",
+      "first_solved_at": "2026-06-29T04:06:44.915Z",
+      "last_pushed_at": "2026-06-29T04:06:44.915Z",
+      "language": "python",
+      "lines": 30
+    },
+    "problem:70": {
+      "kind": "problem",
+      "id": "70",
+      "title": "Calculate Image Brightness",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/70",
+      "path": "problems/0070-calculate-image-brightness",
+      "first_solved_at": "2026-06-29T04:15:19.082Z",
+      "last_pushed_at": "2026-06-29T04:15:19.082Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:37": {
+      "kind": "problem",
+      "id": "37",
+      "title": "Calculate Correlation Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/37",
+      "path": "problems/0037-calculate-correlation-matrix",
+      "first_solved_at": "2026-06-29T05:26:36.736Z",
+      "last_pushed_at": "2026-06-29T05:26:36.736Z",
+      "language": "python",
+      "lines": 40
+    },
+    "problem:41": {
+      "kind": "problem",
+      "id": "41",
+      "title": "Simple Convolutional 2D Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/41",
+      "path": "problems/0041-simple-convolutional-2d-layer",
+      "first_solved_at": "2026-06-29T06:28:29.777Z",
+      "last_pushed_at": "2026-06-29T06:28:29.777Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
