@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:34:47.688Z",
+  "generated_at": "2026-12-05T12:34:50.236Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -728,6 +728,32 @@
       "last_pushed_at": "2026-06-29T06:28:29.777Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:156": {
+      "kind": "problem",
+      "id": "156",
+      "title": "Implement SwiGLU activation function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/156",
+      "path": "problems/0156-implement-swiglu-activation-function",
+      "first_solved_at": "2026-07-01T08:38:48.950Z",
+      "last_pushed_at": "2026-07-01T08:38:48.950Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:102": {
+      "kind": "problem",
+      "id": "102",
+      "title": "Implement the Swish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/102",
+      "path": "problems/0102-implement-the-swish-activation-function",
+      "first_solved_at": "2026-07-01T09:02:33.682Z",
+      "last_pushed_at": "2026-07-01T09:02:33.682Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
